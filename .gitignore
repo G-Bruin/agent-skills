@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets & local state
+.env
+.env.*
+cookies/
+*.log
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

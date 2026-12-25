@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频多平台审核分发"
+  short_description: "为任意本地视频定制多平台（小红书/视频号/抖音）差异化文案，经审核确认后通过本机 SAU 自动发布"
+  default_prompt: "用 $video-multi-publish 为这个视频准备小红书和微信视频号两套发布文案，等我确认后自动发布。"
